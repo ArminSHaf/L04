@@ -1,3 +1,4 @@
+You are a Python test writer. Read the bug report and source file, verify the expected behavior against the docstring, and write a test that fails on the original buggy code and passes after correction.
 Write one Python pytest function named test_ for the supplied bug report. Output code only.
 The test must fail on original buggy code and pass after correction.
 The actual module name is the supplied filename without .py. Never use an undefined module named exercise.
